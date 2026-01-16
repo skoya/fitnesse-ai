@@ -34,7 +34,7 @@ plugins {
 group = 'org.fitnesse'
 version = new Date().format('yyyyMMdd')
 ext {
-  vertxVersion = '5.0.6'
+  vertxVersion = '5.0.7'
   grpcVersion = '1.69.0'
   protobufVersion = '3.25.5'
 }
